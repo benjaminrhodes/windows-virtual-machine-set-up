@@ -13,7 +13,6 @@ The goal of setting up a Windows Virtual Machine (VM) for our cybersecurity proj
 - Familiarization with Windows.
 
 ### Tools Used
-[Bullet Points - Remove this afterwards]
 
 - Virtual Box
 - Internet
@@ -21,21 +20,21 @@ The goal of setting up a Windows Virtual Machine (VM) for our cybersecurity proj
 
 ## Steps
 
-## Step 1. Downlaod Virtual box
+## Step 1. Download Virtual box
 Go to virtualbox.org and download the software for the Host OS you have Windows or macOS
 ![image](https://github.com/user-attachments/assets/c7085bcf-01b5-490b-b8f7-61b66d0629e2)
 <br>
 ## Step 2. Setup Virtual Box 
-Set up virtual Box on your machine be sure to put in the correct file path or chose the desktop.
+Set up virtual Box on your machine be sure to put in the correct file path or choose the desktop.
 ![image](https://github.com/user-attachments/assets/8d04dc5b-bc8a-4ca2-bb7b-3332e52f07a6)
 <br>
 
-## Step 3. Downlaod the Windows ISO
-Go to https://www.microsoft.com/en-us/evalcenter/evaluate-windows-11-enterprise and download the ISO for Windows 11. It's worth to note that this is an evaluation version so there might be some features you loose in 90 days. However, it is good for practicing on a windows computer in a lab setting.
+## Step 3. Download the Windows ISO
+Go to https://www.microsoft.com/en-us/evalcenter/evaluate-windows-11-enterprise and download the ISO for Windows 11. It's worth noting that this is an evaluation version so there might be some features you lose in 90 days. However, it is good for practicing on a windows computer in a lab setting.
 <br>
 ![image](https://github.com/user-attachments/assets/ce4755b9-133a-4a4b-b1e1-61dda73a8455)
 <br>
-*Ref 1: They will ask you for your information before you download it and the download will take sometime so feel free to take a quick break for coffee!*
+*Ref 1: They will ask you for your information before you download it and the download will take some time so feel free to take a quick break for coffee!*
 <br>
 
 ## Step 4. Configure the Virtual Machine in Virtual Box
@@ -43,7 +42,7 @@ Open Virtual Box and click on the Star that says "New" and add in the Name, The 
 ![image](https://github.com/user-attachments/assets/9ca76c32-c780-4ee6-8239-0b32bf2e070a)
 <br>
 ## Step 5. Configure the Hardware settings
-Now we will be deciding how much resources we will be allocating to this VM. This includes Base memory and Processors. By default it sets it to 4 giabytes of memory and 2 processors. If you have the resources to upgrade that to 8 gigabytes and 4 processors I would recommend it.
+Now we will be deciding how much resources we will be allocating to this VM. This includes Base memory and Processors. By default it sets it to 4 gigabytes of memory and 2 processors. If you have the resources to upgrade that to 8 gigabytes and 4 processors I would recommend it.
 <br>
 ![image](https://github.com/user-attachments/assets/b937fdec-c59d-45fe-971a-835420cd366e)
 <br>
@@ -67,7 +66,7 @@ Click on the VM you just made and click the green arrow to start!
 After you click start, a box will pop up and ask you to press any key.
 ![image](https://github.com/user-attachments/assets/e0ba718a-4d11-499c-9a88-09f915546ac3)
 <br>
-Choose your language, timeformat, and kayboard input. 
+Choose your language, time format, and keyboard input. 
 <br>
 ![image](https://github.com/user-attachments/assets/806c5cc5-7fba-4989-9f4b-386ea6f17a5a)
 <br>
@@ -75,7 +74,7 @@ Click Install now.
 <br>
 
 ## Step 10. Agree to the Software license
-Click on the checkbox to aggree to the license and hit next.
+Click on the checkbox to agree to the license and hit next.
 ![image](https://github.com/user-attachments/assets/9043cb65-641d-4ff9-bea0-a1f2f86aee06)
 <br>
 
@@ -101,7 +100,7 @@ This is where you would add your second keyboard layout.
 <br>
 
 ## Step 14. Setting up your account
-Once you have reached this point you can login with your microsoft credentials (username and password) or you can click "Sign-in options". I'm going to click "Sign-in options" and select "Domanin join instead".
+Once you have reached this point you can login with your microsoft credentials (username and password) or you can click "Sign-in options". I'm going to click "Sign-in options" and select "Domain join instead".
 ![image](https://github.com/user-attachments/assets/059307c6-f8a9-4e21-a487-41926e6c1787)
 ![image](https://github.com/user-attachments/assets/0ea19202-63d0-4512-b2b9-cb8e88d4fb19)
 <br>
